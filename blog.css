@@ -1,0 +1,40 @@
+/* Blog-only presentation. The existing shared site stylesheet is unchanged. */
+.blog-content { min-height: 20rem; }
+.blog-page #soro-blog .soro-blog {
+  --soro-bg: transparent;
+  --soro-text: var(--ink);
+  --soro-text-secondary: var(--muted);
+  --soro-text-muted: #aeb4bb;
+  --soro-border: #525960;
+  --soro-border-hover: #c69370;
+  --soro-card-bg: #14171a;
+  --soro-hover-bg: #262a2f;
+  --soro-link: var(--bright);
+  --soro-shadow: #0005;
+  font-family: inherit;
+}
+.blog-page #soro-blog .soro-blog-card-title,
+.blog-page #soro-blog .soro-blog-article-title,
+.blog-page #soro-blog .soro-blog-article-content h2,
+.blog-page #soro-blog .soro-blog-article-content h3 {
+  font-family: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  font-weight: 800;
+}
+.blog-page #soro-blog .soro-blog-card-title { font-size: 1.6rem; }
+.blog-page #soro-blog .soro-blog-card-excerpt { font-size: 1rem; }
+.blog-page #soro-blog .soro-blog-card-date { font-size: .875rem; }
+.blog-page #soro-blog .soro-blog-pager a,
+.blog-page #soro-blog .soro-blog-pager span,
+.blog-page #soro-blog .soro-blog-back { min-height: 44px; min-width: 44px; }
+.blog-page #soro-blog .soro-blog-card:focus-visible,
+.blog-page #soro-blog .soro-blog-back:focus-visible,
+.blog-page #soro-blog .soro-blog-pager a:focus-visible { outline: 3px solid #ffc493; outline-offset: 4px; }
+.blog-page #soro-blog .soro-blog-article-content { overflow-wrap: anywhere; }
+.blog-page #soro-blog .soro-blog-article-content p { color: inherit; }
+.blog-page #soro-blog .soro-blog-article-content a { text-decoration: underline; }
+.blog-page #soro-blog .soro-blog-article-content table { display: block; max-width: 100%; overflow-x: auto; }
+.blog-page:has(.soro-blog-article) .blog-intro { display: none; }
+.blog-unavailable { padding-block: 3rem; text-align: center; }
+@media (prefers-reduced-motion: reduce) {
+  .blog-page #soro-blog * { animation: none !important; scroll-behavior: auto; }
+}
