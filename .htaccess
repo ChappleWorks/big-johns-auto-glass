@@ -1,5 +1,10 @@
 RewriteEngine On
 RewriteRule ^contact-us/directions/?$ https://leesburgautoglass.com/quote.html [R=301,L]
+
+# Consolidate the duplicate www host without discarding query parameters.
+RewriteCond %{HTTP_HOST} ^www\.leesburgautoglass\.com$ [NC]
+RewriteRule ^ https://leesburgautoglass.com%{REQUEST_URI} [R=301,L]
+
 RewriteRule ^autoglass/?$ /services.html [R=301,L]
 RewriteRule ^contact-us/?$ /quote.html [R=301,L]
 RewriteRule ^accessories/?$ /merch.html [R=301,L]
