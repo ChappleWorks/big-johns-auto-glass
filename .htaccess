@@ -1,0 +1,8 @@
+RewriteEngine On
+RewriteRule ^contact-us/directions/?$ https://leesburgautoglass.com/quote.html [R=301,L]
+RewriteRule ^autoglass/?$ /services.html [R=301,L]
+RewriteRule ^contact-us/?$ /quote.html [R=301,L]
+RewriteRule ^accessories/?$ /merch.html [R=301,L]
+RewriteRule ^autoglass/window-tinting/?$ /services.html [R=301,L]
+RewriteRule ^special-offers/?$ /quote.html [R=301,L]
+RewriteRule ^sitemap/?$ / [R=301,L]
